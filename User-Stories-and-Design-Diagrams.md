@@ -14,7 +14,7 @@
 The following diagrams are included in the `/Design_Diagrams` folder of the project repo:
 
 - **D0 : High-Level Architecture**  
-- **D1  : Subsystem Architecture**  
+- **D1 : Subsystem Architecture**  
 - **D2 : Detailed Data Flow Diagram**
 
 For detailed explanations of components and conventions, see the page:  
