@@ -23,5 +23,4 @@ This Wiki contains all Fall 2025 documentation required for Assignment #10.
 
 ---
 
-All assignments referenced include direct revisions based on professor feedback and your earlier submissions.
 
