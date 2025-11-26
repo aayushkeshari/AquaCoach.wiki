@@ -9,7 +9,7 @@
 
 ---
 
-## D0 – High-Level System Architecture
+## D0: High-Level System Architecture
 Shows how user input, environmental data, and system logic interact:
 - User inputs → Intake Manager  
 - Weather API / HealthKit → External Data Interface  
@@ -18,7 +18,7 @@ Shows how user input, environmental data, and system logic interact:
 
 ---
 
-## D1 – Subsystem Architecture
+## D1: Subsystem Architecture
 Subsystems include:
 - **UI Layer**  
 - **User Profile Manager**  
@@ -31,7 +31,7 @@ Subsystems include:
 
 ---
 
-## D2 – Detailed Data Flow
+## D2: Detailed Data Flow
 Shows precise flow:
 - UI → Validation → Storage  
 - Weather/Health Data → Goal Engine  
