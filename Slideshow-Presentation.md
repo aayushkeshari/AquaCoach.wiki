@@ -3,7 +3,7 @@
 This page links to the Final Fall Presentation (Assignment #8).
 
 ## Slide Deck
-File: `AquaCoach_SeniorDesign_Presentation.pptx`
+https://github.com/aayushkeshari/AquaCoach/blob/main/Keynote/AquaCoach%20Keynote.pptx
 
 ## Keynote Address
 https://youtu.be/yWbmI3NppBM
